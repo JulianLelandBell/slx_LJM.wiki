@@ -8,12 +8,10 @@ You will need to install both LabJack LJM and LabJack's MATLAB for LJM before us
 This blockset is not intended for control purposes. Much of the functionality in this blockset is implemented in base MATLAB, so speed/determinism is not guaranteed, and this has not been tested with Simulink real-time products.
 
 For more information, please visit:  
-* T-series DAQs: [https://labjack.com/pages/support?doc=/datasheets/t-series-datasheet/t-series-datasheet-overview/](https://labjack.com/pages/support?doc=/datasheets/t-series-datasheet/t-series-datasheet-overview/)
-* LabJack LJM: [https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Finstaller-downloads%2Fljm-software-installers-t4-t7-digit%2F](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Finstaller-downloads%2Fljm-software-installers-t4-t7-digit%2F)
-* MATLAB for LJM: [https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Fexample-codewrappers%2Fmatlab-for-ljm-windows%2F](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Fexample-codewrappers%2Fmatlab-for-ljm-windows%2F) 
+* [T-series DAQs](https://labjack.com/pages/support?doc=/datasheets/t-series-datasheet/t-series-datasheet-overview/)
+* [LabJack LJM](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Finstaller-downloads%2Fljm-software-installers-t4-t7-digit%2F)
+* [MATLAB for LJM](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Fexample-codewrappers%2Fmatlab-for-ljm-windows%2F) 
 
-## Roadmap
-Next items to be added to this codebase:
 
 ## Citation
 
