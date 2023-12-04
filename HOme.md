@@ -1,4 +1,6 @@
-# About
+#slx_LJM
+
+## About
 slx_LJM is a simple blockset that enables interaction with LabJack T-series data acquisition interfaces from within Simulink. This blockset aims to be as user-friendly as possible, so that users can quickly set up Simulink models to read inputs and command outputs with the LabJack.
 
 You will need to install both LabJack LJM and LabJack's MATLAB for LJM before use. slx_LJM is only available for Windows, because MATLAB for LJM (published by LabJack) is only developed for Windows systems.
