@@ -11,3 +11,10 @@ For more information, please visit:
 * T-series DAQs: [https://labjack.com/pages/support?doc=/datasheets/t-series-datasheet/t-series-datasheet-overview/](https://labjack.com/pages/support?doc=/datasheets/t-series-datasheet/t-series-datasheet-overview/)
 * LabJack LJM: [https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Finstaller-downloads%2Fljm-software-installers-t4-t7-digit%2F](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Finstaller-downloads%2Fljm-software-installers-t4-t7-digit%2F)
 * MATLAB for LJM: [https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Fexample-codewrappers%2Fmatlab-for-ljm-windows%2F](https://labjack.com/pages/support?doc=%2Fsoftware-driver%2Fexample-codewrappers%2Fmatlab-for-ljm-windows%2F) 
+
+## Roadmap
+Next items to be added to this codebase:
+
+## Citation
+
+Please cite this codebase if you find it useful!   [![DOI](https://zenodo.org/badge/727206724.svg)](https://zenodo.org/doi/10.5281/zenodo.10256471)
